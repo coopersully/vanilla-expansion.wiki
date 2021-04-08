@@ -1,3 +1,4 @@
+![](https://i.imgur.com/0zQ5wAo.png)
 # How to install Vanilla Expansion
 ## Singleplayer Worlds
 1. You can find the latest version of the pack on the [releases page](https://github.com/coopersully/vanilla-expansion/releases).
